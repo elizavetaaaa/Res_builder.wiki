@@ -73,7 +73,7 @@ A file path at desktop which will be in ​ “nameSurname.docx”​ is being c
 3. In case of successful / unsuccessful execution the alert message with special
 information will appear
 
-![resume](https://imgur.com/guoIc7E);
+![](https://i.imgur.com/guoIc7E.png)
 
 “Search” function
 
