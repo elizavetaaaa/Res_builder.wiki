@@ -47,6 +47,8 @@ were created with validation constraints - can not be empty(
 because these data is the most necessary) and also non letter
 symbols can not be added for name and surname fields.
 
+![](https://imgur.com/ttnR0ej) ![](https://imgur.com/VShZK2S)
+
 “Choose file” function
 
  This function let user choose an image file for adding a personal photo. After clicking the
@@ -72,6 +74,8 @@ A file path at desktop which will be in ​ “nameSurname.docx”​ is being c
 2. All input data is added to created file
 3. In case of successful / unsuccessful execution the alert message with special
 information will appear
+
+![](https://imgur.com/Pi8euXF)
 
 ![](https://i.imgur.com/guoIc7E.png)
 
