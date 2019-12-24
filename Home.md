@@ -47,7 +47,7 @@ were created with validation constraints - can not be empty(
 because these data is the most necessary) and also non letter
 symbols can not be added for name and surname fields.
 
-![](https://imgur.com/ttnR0ej) ![](https://imgur.com/VShZK2S)
+![](https://imgur.com/ttnR0ej.png) ![](https://imgur.com/VShZK2S.png)
 
 “Choose file” function
 
@@ -75,7 +75,7 @@ A file path at desktop which will be in ​ “nameSurname.docx”​ is being c
 3. In case of successful / unsuccessful execution the alert message with special
 information will appear
 
-![](https://imgur.com/Pi8euXF)
+![](https://i.imgur.com/D1l7WBY.png)
 
 ![](https://i.imgur.com/guoIc7E.png)
 
